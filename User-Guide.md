@@ -1,4 +1,6 @@
-# Opening a file
+# User Guide
+
+## Opening a file
 
 A file can be opened from the command line by using the 'wv' command line tool:
 
@@ -6,7 +8,7 @@ A file can be opened from the command line by using the 'wv' command line tool:
 
 It can also be opened by selecting the file menu and clicking 'open'.  View settings for an open file are stored in a hidden file called .<filename>.traceconfig.
 
-# Managing which nets are visible
+##  Managing which nets are visible
 
 When you open a file, the view will initially be blank. 
 
