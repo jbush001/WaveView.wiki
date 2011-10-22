@@ -26,15 +26,24 @@ You can bring up a pane to show available signals by clicking the signal toolbar
 
 If you want to make signals visible, simply drag them to to the view area on the left. Note that you can select multiple items by holding down alt/command and clicking.  If you drag a parent node of the hierarchy, all children will be dragged as well.
 
-![search pane](https://github.com/jbush001/WaveView/wiki/signals-added.png)
+![signals added](https://github.com/jbush001/WaveView/wiki/signals-added.png)
 
 You can also select the search tab.  If you type into the blank, the list will be pared down to show only signals that match some part of the string:
 
-![search pane](https://github.com/jbush001/WaveView/wiki/searchview.png)
+![search view](https://github.com/jbush001/WaveView/wiki/searchview.png)
 
 These can be dragged as with the other view.
 
 To remove signals from the view, right click and select the delete item _todo: add ability to remove by dragging_
 
+## Signal sets
+
+Often there are certain groups of signals that are useful to have when debugging certain areas.  If you have a set of signals visible that you'd like to recall later, click on the 'net' menu and select 'save net set'.  You will be prompted to enter a name of a set.  
+
+![search pane](https://github.com/jbush001/WaveView/wiki/save-net-set.png)
+
+Once you have saved the set of signals, the name of the net set you have produced will appear in the 'net' menu.  If you click this item, the order and visibility of signals will be restored.
+
+![search pane](https://github.com/jbush001/WaveView/wiki/recall-net-set.png)
 
 
