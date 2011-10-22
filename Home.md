@@ -8,4 +8,4 @@ This is a work in progress and there are a number of places where functionality 
 
 ![Screenshot](https://github.com/jbush001/WaveView/wiki/screenshot.png)
 
-[User Guide](User Guide)
+[User Guide](https://github.com/jbush001/WaveView/wiki/User Guide)
