@@ -1,5 +1,11 @@
 # User Guide
 
+## Overview
+
+The main view looks like this.  On the left are names of currently visible nets.  The blue text under each net  displays the value of the signal at the cursor position.  The cursor is a vertical red line.  Clicking anywhere in the waveform area will move the cursor to that position.
+
+![empty](https://github.com/jbush001/WaveView/wiki/screenshot.png)
+
 ## Opening a file
 
 A file can be opened from the command line by using the 'wv' command line tool:
