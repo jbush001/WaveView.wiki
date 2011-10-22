@@ -56,6 +56,6 @@ The marker will then be visible as a dotted line:
 
 ![search pane](https://github.com/jbush001/WaveView/wiki/marker-inserted.png)
 
-You can view a list of all markers by selecting 'show marker list' from the marker menu:
+You can view a list of all markers by selecting 'show marker list' from the marker menu.  Double clicking one in the marker list will automatically snap the waveform view to that timestamp.
 
 ![search pane](https://github.com/jbush001/WaveView/wiki/marker-list.png)
