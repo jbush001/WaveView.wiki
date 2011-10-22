@@ -1,3 +1,5 @@
+# User Guide
+
 ## Opening a file
 
 A file can be opened from the command line by using the 'wv' command line tool:
