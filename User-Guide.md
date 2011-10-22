@@ -36,7 +36,7 @@ These can be dragged as with the other view.
 
 To remove signals from the view, right click and select the delete item _todo: add ability to remove by dragging_
 
-## Signal sets
+## Net sets
 
 Often there are certain groups of signals that are useful to have when debugging certain areas.  If you have a set of signals visible that you'd like to recall later, click on the 'net' menu and select 'save net set'.  You will be prompted to enter a name of a set.  
 
@@ -46,4 +46,16 @@ Once you have saved the set of signals, the name of the net set you have produce
 
 ![search pane](https://github.com/jbush001/WaveView/wiki/recall-net-set.png)
 
+## Markers
 
+If there is a specific time you'd like to tag, move the cursor to that time by clicking on the waveform, then go to the marker menu and click 'add marker'.  You will be prompted to enter a description.
+
+![search pane](https://github.com/jbush001/WaveView/wiki/insert-marker.png)
+
+The marker will then be visible as a dotted line:
+
+![search pane](https://github.com/jbush001/WaveView/wiki/marker-inserted.png)
+
+You can view a list of all markers by selecting 'show marker list' from the marker menu:
+
+![search pane](https://github.com/jbush001/WaveView/wiki/marker-list.png)
