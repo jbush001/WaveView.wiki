@@ -1,4 +1,4 @@
-WaveView is a Java based digital waveform viewer.  It currently can read VCD (value change dump) files.
+WaveView is a digital waveform viewer. 
 
 I created WaveView because I was frustrated with certain aspects of using GtkWave. One of the biggest was controlling which signals were visible. WaveView allows adding and reordering signals by dragging and dropping. It also allows the user to save the visible signal configurations in 'signal sets' that can be reloaded easily.
 
