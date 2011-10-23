@@ -46,4 +46,19 @@ Once you have saved the set of signals, the name of the net set you have produce
 
 ![search pane](https://github.com/jbush001/WaveView/wiki/recall-net-set.png)
 
+## Data Formats
+
+You can change the format of the data that is displayed in the waveform and under
+each net name by right clicking the net name and selecting the format sub-menu.
+
+![search pane](https://github.com/jbush001/WaveView/wiki/set-format.png)
+
+The enum option allows setting special text for each value.  This is useful
+for signals that represent states in a finite state machine.  When the enum
+item is selected, a special window pops up that allows defining mappings.
+The value field must be in base 10:
+
+![search pane](https://github.com/jbush001/WaveView/wiki/define-enum.png)
+
+![search pane](https://github.com/jbush001/WaveView/wiki/trace-with-enum.png)
 
