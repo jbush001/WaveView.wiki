@@ -7,3 +7,5 @@ WaveView is written in Java, mostly because it is cross-platform. It currently o
 This is a work in progress and there are a number of places where functionality is missing.
 
 ![Screenshot](https://github.com/jbush001/WaveView/wiki/screenshot.png)
+
+[User Guide](https://github.com/jbush001/WaveView/wiki/User Guide)
