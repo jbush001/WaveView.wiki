@@ -8,10 +8,6 @@ The main view looks like this.  On the left are names of currently visible nets.
 
 ## Opening a file
 
-A file can be opened from the command line by using the 'wv' command line tool:
-
-`wv trace.vcd` 
-
 It can also be opened by selecting the file menu and clicking 'open'.  View settings for an open file are stored in a hidden file called .<filename>.traceconfig.
 
 ##  Managing which nets are visible
@@ -20,7 +16,7 @@ When you open a file, the view will initially be blank.
 
 ![empty](https://github.com/jbush001/WaveView/wiki/empty-window.png)
 
-You can bring up a pane to show available signals by clicking the signal toolbar button ( ![search](https://github.com/jbush001/WaveView/wiki/net-search.png) ).  A pane will be displayed on the left.There are two tabs at the top of the window.  The first selects a tree view, which gives a hierarchical view of the design.  Each part of the hiearchy can be opened.  
+You can bring up a pane to show available signals by clicking the signal toolbar button ( ![search](https://github.com/jbush001/WaveView/wiki/net-search.png) ).  A pane will be displayed on the left.There are two tabs at the top of the window.  The first selects a tree view, which gives a hierarchical view of the design.  Each part of the hierarchy can be opened.  
 ![search pane](https://github.com/jbush001/WaveView/wiki/treeview.png)
 
 
@@ -68,11 +64,23 @@ each net name by right clicking the net name and selecting the format sub-menu.
 ![search pane](https://github.com/jbush001/WaveView/wiki/set-format.png)
 
 The enum option allows setting special text for each value.  This is useful
-for signals that represent states in a finite state machine.  When the enum
-item is selected, a special window pops up that allows defining mappings.
-The value field must be in base 10:
+for signals that represent states in a finite state machine. When you select
+this option, a file dialog will open prompting for a file that contains
+the mapping. This file contains one mapping per line, with each having
+a combination of a value and name. For example:
 
-![search pane](https://github.com/jbush001/WaveView/wiki/define-enum.png)
+    0 STATE_IDLE
+    1 STATE_LOAD
+    2 STATE_WAIT 
 
 ![search pane](https://github.com/jbush001/WaveView/wiki/trace-with-enum.png)
 
+## Searching
+
+You can search for a specific logic condition by selecting Edit->Find. 
+- You must use the full dotted path hierarchy for signals specified in the find expression. For use 'TOP.mod1.clk' rather than just 'clk'
+- You can compare values using operators >, >=, <, <=, =, or <>. A net must always be compared to a constant value.
+- Numbers bases can be decimal ('d), hexadecimal ('h) or binary ('b)
+- You can combine conditionals with 'and', 'or', and parentheses. For example:
+
+        mod1.read_en and (mod1.read_addr = 'h1000 or mod1.read_addr = 'h1004)
