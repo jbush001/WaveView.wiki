@@ -1,4 +1,4 @@
-Two implementations are used: one uses the existing TransitionVector, the other ArrayList<Transition>. Loading a test file that contains:
+Two implementations are used: one uses the existing TransitionVector, the other ArrayList&lt;Transition&gt;. Loading a test file that contains:
 
 * 721,863,964 bytes
 * 27,570,778 total transitions
