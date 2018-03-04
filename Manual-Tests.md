@@ -1,4 +1,4 @@
-1. Load nets, add some to name view. Hover over one and ensure the fully qualified name is visible.
+1. Load nets, add some to name view. Hover over one and ensure the fully path (e.g. x.y.z) is visible.
 1. Add enough nets that a vertical scrollbar is required. Scroll down. Delete an item. Ensure the net name and waveform views are vertically still lined up properly
 1. Open waveform. Remain scrolled to top. Remove item from list. Ensure it is removed from both the waveform and net name list view.
 1. Test bases. Select multiple nets, right click:
@@ -22,4 +22,4 @@ Ensure the waveform and net name views update with new value format.
    1 Ensure wave area updates
    1 Check add pane, net tree and search views to ensure they’ve updated
 1. Drag reorder
-1. Ensure format is saved when closing
+1. Change the format of an item. Close the window. Reopen and ensure the new format is still shown. 
