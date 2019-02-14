@@ -78,9 +78,9 @@ a combination of a value and name. For example:
 ## Searching
 
 You can search for a specific logic condition by selecting Edit->Find. 
-- You must use the full dotted path hierarchy for signals specified in the find expression. For example,  'TOP.mod1.clk' rather than just 'clk'
-- You can compare values using operators >, >=, <, <=, =, or <>. You can compare two nets or a net to a constant. Using a value by itself will evaluate to true if the value is non-zero.
-- Numbers bases can be decimal ('d), hexadecimal ('h) or binary ('b). Numbers without a prefix default to decimal.
+- In the case where a signal is ambiguous, use a longer full dotted path hierarchy in the find expression. For example,  'mod1.clk' rather than just 'clk'
+- You can compare values using operators >, >=, <, <=, =, or <>. You can compare two nets or a net to a constant. Using a net name by itself will evaluate to true if the value is non-zero.
+- Numbers bases can be decimal ('d), hexadecimal ('h), octal ('o), or binary ('b). Numbers without a prefix default to decimal.
 - You can combine conditionals with 'and', 'or', and parentheses. For example:
 
         mod1.read_en and (mod1.read_addr = 'h1000 or mod1.read_addr = 'h1004)
